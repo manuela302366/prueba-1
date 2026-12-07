@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   
+    <style type="text/tailwindcss">
+      @theme {
+        --color-bg:#0F1720;
+        --color-surface:#1A2535;     /*Tarjetas de espacios, opiniones y precios */
+        --color-footer:#131D2A;    /* Pie de página*/
+        --color-accent: #FFB347;    /* Botones, íconos, etiquetas, título destacado (amarillo)*/
+        --color-text: #FFFFFF;     /*Títulos y texto principal*/
+        --color-parrafo:#94A3B8;      /*Párrafos secundarios*/
+        --color-on-accent:#0F1720;  /*Texto sobre fondo ámbar*/
+        --color-error: #FF6B6B;     /* campo de correo inválido*/
+
+        --font-body: "inter", sans-serif;
+      }
+
+    </style> 
+  </head>
+
+ <header class=" w-full bg-bg font-body  backdrop-blur-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-10 flex justify-between items-center h-20">
+        <h1 class="bg-bg text-text" > Altura<span class="text-accent">cowork</span></h1>
+  <body class="bg-bg">
+
+
+<nav>
+  <ul class="flex gap-12 text-base text-text  items-center font-medium">
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#">Nosotros</a></li>
+    <li><a href="#">Espacios</a></li>
+    <li><a href="#">Preguntas</a></li>
+    <li><a href="#">Opiniones</a></li>
+    <li><a href="#">Precios</a></li>
+   </ul>
+</nav>
+</div>
+</header>
+
+<main>
+    <section class="w-full bg-bg">
+ <div >
+    <div>
+        <h1 class="text-accent text-3xl font-bold text-center">Espacios que impulsan<span class="text-text block">tu forma de trabajar</span></h1>
+        <br>
+        <p class="text-parrafo text-center px-4"> Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
+</div>
+</div>
+<form class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-8">
+  
+<input type="email" placeholder="tucorreo@ejemplo.com"
+Class="rounded-full text-text text-center p-3 border border-white">
+
+
+<button class="text-surface bg-accent font-bold rounded-full p-3">Reservar visita</button>
+</form>
+
+</section>
+
+<!--seccion 2-->
+<!--bloque 1-->
+ <section class="py-10 px-4">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+<div>
+    <button class="text-accent bg-accent/10 font-bold rounded-full p-3 mt-10 mb-10">Nosotros</button>
+
+    <h2 class="text-text text-3xl font-bold">Un lugar pensado para conectarte y conectar</h2>
+    <br>
+    <p class="text-parrafo mb-4">Tenemos tres sedes El Poblado,Laureles y Emvigado con nternet de fibra, café de origen y comunidad. Llegas con tu portatil y nosotros nos encargamos del resto</p>
+
+    <button class="text-surface bg-accent font-bold rounded-full p-3">Ver espacios -></button>
+</div>
+<!--bloque 2 img-->
+<div>
+    <img src="./img/Screenshot From 2026-12-07 10-43-24.png">
+</div>
+</div>
+ </section>
+
+ <section class="py-10 px-4">
+       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+<div>
+    <div>
+    <button class="text-accent bg-accent/10 font-bold rounded-full p-3 mt-10 mb-10">Espacios</button>
+    </div>
+    <div>
+        <h2 class="text-text text-3xl font-bold">Planes para cada etapa de tu equipo</h2>
+        <p class="text-parrafo">Freelancers,startups y equipos remotos ya trabajan con nosotros todos los días.</p>
+    </div>
+ <div>
+
+ </div>
+ </section>
+
+
+
+
+</main>
+ 
+  </body>
+</html>
